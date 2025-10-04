@@ -1,0 +1,9 @@
+{
+    "vertices": ["A", "B", "C", "D"],
+    "edges": [
+        {"from": "A", "to": "B", "weight": 5, "directed": false},
+        {"from": "B", "to": "C", "weight": 3, "directed": false},
+        {"from": "C", "to": "D", "weight": 4, "directed": true},
+        {"from": "D", "to": "A", "weight": 2, "directed": true}
+    ]
+}

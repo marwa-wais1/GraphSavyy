@@ -1,0 +1,95 @@
+{
+  "vertices": ["A", "B", "C", "D", "E", "F", "G", "I", "J", "K", "H"],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "A",
+      "to": "F",
+      "weight": 4,
+      "directed": false
+    },
+    {
+      "from": "A",
+      "to": "G",
+      "weight": 2,
+      "directed": false
+    },
+    {
+      "from": "A",
+      "to": "C",
+      "weight": 2,
+      "directed": false
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "E",
+      "to": "G",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "E",
+      "to": "F",
+      "weight": 3,
+      "directed": false
+    },
+    {
+      "from": "G",
+      "to": "C",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "J",
+      "to": "C",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "weight": 3,
+      "directed": false
+    },
+    {
+      "from": "I",
+      "to": "J",
+      "weight": 3,
+      "directed": false
+    },
+    {
+      "from": "I",
+      "to": "K",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "J",
+      "to": "K",
+      "weight": 1,
+      "directed": false
+    },
+    {
+      "from": "H",
+      "to": "K",
+      "weight": 1,
+      "directed": false
+    }
+  ]
+}

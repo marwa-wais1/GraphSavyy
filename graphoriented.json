@@ -1,0 +1,92 @@
+{
+    "vertices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K"
+    ],
+    "edges": [
+        {
+            "from": "A",
+            "to": "B",
+            "directed": true
+        },
+        {
+            "from": "A",
+            "to": "F",
+            "directed": true
+        },
+        {
+            "from": "A",
+            "to": "C",
+            "directed": true
+        },
+        {
+            "from": "G",
+            "to": "A",
+            "directed": true
+        },
+        {
+            "from": "F",
+            "to": "E",
+            "directed": true
+        },
+        {
+            "from": "E",
+            "to": "D",
+            "directed": true
+        },
+        {
+            "from": "E",
+            "to": "G",
+            "directed": true
+        },
+        {
+            "from": "D",
+            "to": "F",
+            "directed": true
+        },
+        {
+            "from": "C",
+            "to": "G",
+            "directed": true
+        },
+        {
+            "from": "C",
+            "to": "J",
+            "directed": true
+        },
+        {
+            "from": "C",
+            "to": "H",
+            "directed": true
+        },
+        {
+            "from": "J",
+            "to": "I",
+            "directed": true
+        },
+        {
+            "from": "J",
+            "to": "K",
+            "directed": true
+        },
+        {
+            "from": "I",
+            "to": "K",
+            "directed": true
+        },
+        {
+            "from": "H",
+            "to": "H",
+            "directed": true
+        }
+    ]
+}

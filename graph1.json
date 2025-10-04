@@ -1,0 +1,28 @@
+{
+    "vertices": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "edges": [
+        {
+            "from": "1",
+            "to": "2",
+            "weight": 22,
+            "directed": true
+        },
+        {
+            "from": "1",
+            "to": "4",
+            "weight": null,
+            "directed": false
+        },
+        {
+            "from": "1",
+            "to": "3",
+            "weight": 33,
+            "directed": false
+        }
+    ]
+}
